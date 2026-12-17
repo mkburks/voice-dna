@@ -42,7 +42,7 @@ See [`examples/sample-profile.md`](examples/sample-profile.md) for a finished pr
 
 **Claude Code**
 ```bash
-git clone https://github.com/mkburks/voice-dna.git
+git clone https://github.com/myblackguard/voice-dna.git
 cp -r voice-dna/skills/voice-dna ~/.claude/skills/
 ```
 Claude Code saves your profile as `VOICE_DNA.md` in the project root.
@@ -66,6 +66,6 @@ examples/
 ## Built by
 
 **Michael Burks Jr.** I build AI agents, Claude skills, and operator dashboards for small businesses.
-More work: [github.com/mkburks](https://github.com/mkburks)
+More work: [github.com/myblackguard](https://github.com/myblackguard)
 
 What would you write more of if every draft already sounded like you?
